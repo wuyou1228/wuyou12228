@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "activity-fault-app",
+  "description": "报错测试素材：复现活动报名时图片字段丢失导致的接口 400 参数校验异常",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}

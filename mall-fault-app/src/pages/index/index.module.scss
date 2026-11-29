@@ -1,0 +1,282 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: $spacing-lg $page-padding 64rpx;
+  background: linear-gradient(180deg, #eef0ff 0%, $color-bg-page 360rpx);
+}
+
+.hero {
+  padding: $spacing-md 0 $spacing-lg;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: $spacing-sm;
+  color: $color-primary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+}
+
+.title {
+  display: block;
+  max-width: $max-content-width;
+  color: $color-text-primary;
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+}
+
+.description {
+  display: block;
+  margin-top: $spacing-sm;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+  line-height: $line-height-loose;
+}
+
+.priorityBadge {
+  display: inline-flex;
+  margin-top: $spacing-sm;
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-sm;
+  background: rgba(227, 77, 89, 0.1);
+}
+
+.priorityText {
+  color: $color-error;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.modeCard,
+.orderCard {
+  width: 100%;
+  max-width: $max-content-width;
+  margin-bottom: $spacing-md;
+  padding: $spacing-lg;
+  border-radius: $radius-lg;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+}
+
+.modeHeader,
+.cardHeader,
+.priceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  color: $color-text-primary;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+}
+
+.modeHint,
+.statusText {
+  color: $color-text-tertiary;
+  font-size: $font-size-xs;
+}
+
+.modeSwitch {
+  display: flex;
+  gap: $spacing-xs;
+  margin-top: $spacing-sm;
+  padding: $spacing-xs;
+  border-radius: $radius-button;
+  background: $color-bg-hover;
+}
+
+.modeButton {
+  @include button-reset;
+  min-width: 0;
+  height: $button-height-sm;
+  flex: 1;
+  border: 2rpx solid transparent;
+  border-radius: $radius-button;
+  color: $color-text-secondary;
+  background: transparent;
+  font-size: $font-size-sm;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.modeButtonActive {
+  color: $color-primary;
+  background: $color-bg-card;
+  font-weight: $font-weight-semibold;
+}
+
+.productRow {
+  display: flex;
+  align-items: center;
+  margin-top: $spacing-md;
+  padding-bottom: $spacing-md;
+  border-bottom: 2rpx solid $color-divider;
+}
+
+.productVisual {
+  width: 144rpx;
+  height: 144rpx;
+  margin-right: $spacing-md;
+  flex-shrink: 0;
+  border-radius: $radius-md;
+  background: linear-gradient(135deg, #27273d 0%, #62628a 100%);
+  @include flex-center;
+}
+
+.productVisualText {
+  color: $color-text-white;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  letter-spacing: 4rpx;
+}
+
+.productInfo {
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.productName {
+  color: $color-text-primary;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  @include text-ellipsis;
+}
+
+.productSpec {
+  margin-top: $spacing-xs;
+  color: $color-text-tertiary;
+  font-size: $font-size-sm;
+}
+
+.productPrice {
+  margin-top: $spacing-sm;
+  color: $color-primary;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+}
+
+.quantity {
+  align-self: flex-start;
+  color: $color-text-tertiary;
+  font-size: $font-size-sm;
+}
+
+.addressBox {
+  margin: $spacing-md 0;
+  padding: $spacing-sm;
+  border-radius: $radius-md;
+  background: $color-bg-page;
+}
+
+.addressLabel {
+  display: block;
+  margin-bottom: $spacing-xs;
+  color: $color-text-primary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+}
+
+.addressText {
+  display: block;
+  margin-top: $spacing-xs;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.priceRow {
+  margin-top: $spacing-sm;
+}
+
+.priceLabel,
+.priceValue {
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.totalRow {
+  margin-top: $spacing-md;
+  padding-top: $spacing-md;
+  border-top: 2rpx solid $color-divider;
+}
+
+.totalLabel {
+  color: $color-text-primary;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+}
+
+.totalPrice {
+  color: $color-primary;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+}
+
+.operationTip {
+  display: block;
+  margin: 0 0 $spacing-sm;
+  color: $color-text-tertiary;
+  font-size: $font-size-xs;
+  text-align: center;
+}
+
+.submitButton {
+  @include button-reset;
+  width: 100%;
+  max-width: $max-content-width;
+  min-width: 240rpx;
+  height: $button-height-lg;
+  border: 2rpx solid transparent;
+  border-radius: $radius-button;
+  color: $color-text-white;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+}
+
+.successBox {
+  width: 100%;
+  max-width: $max-content-width;
+  margin-top: $spacing-md;
+  padding: $spacing-lg;
+  border: 2rpx solid rgba(22, 163, 74, 0.16);
+  border-radius: $radius-lg;
+  background: rgba(22, 163, 74, 0.06);
+}
+
+.successTitle {
+  display: block;
+  color: $color-success;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+}
+
+.successText {
+  display: block;
+  margin-top: $spacing-xs;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.footerNote {
+  display: block;
+  margin-top: $spacing-lg;
+  color: $color-text-tertiary;
+  font-size: $font-size-xs;
+  text-align: center;
+}

@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "booking-fault-app",
+  "description": "报错测试素材：复现门店预约选择日期时排班数据解析失败导致的白屏异常",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}

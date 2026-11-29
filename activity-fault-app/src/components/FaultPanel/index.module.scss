@@ -1,0 +1,205 @@
+@use '@/styles/variables.scss' as *;
+
+.panel {
+  width: 100%;
+  max-width: $max-content-width;
+  margin-top: $spacing-md;
+  padding: $spacing-lg;
+  background: $color-bg-card;
+  border: 2rpx solid rgba(227, 77, 89, 0.18);
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.errorIcon {
+  width: 64rpx;
+  height: 64rpx;
+  margin-right: $spacing-sm;
+  flex-shrink: 0;
+  border-radius: $radius-round;
+  background: rgba(227, 77, 89, 0.1);
+  @include flex-center;
+}
+
+.errorIconText {
+  color: $color-error;
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+}
+
+.heading {
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.eyebrow {
+  margin-bottom: $spacing-xs;
+  color: $color-error;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+}
+
+.title {
+  color: $color-text-primary;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  line-height: $line-height-tight;
+}
+
+.summary {
+  display: block;
+  margin-top: $spacing-sm;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+  line-height: $line-height-loose;
+}
+
+.actions {
+  display: flex;
+  gap: $spacing-sm;
+  margin-top: $spacing-md;
+}
+
+.actionButton,
+.copyButton {
+  @include button-reset;
+  min-width: 0;
+  height: $button-height-sm;
+  flex: 1;
+  border: 2rpx solid transparent;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.85;
+    transform: scale(0.98);
+  }
+}
+
+.actionButton {
+  color: $color-primary;
+  background: rgba(91, 91, 214, 0.08);
+}
+
+.activeButton {
+  background: rgba(91, 91, 214, 0.15);
+}
+
+.copyButton {
+  color: $color-text-white;
+  background: $color-primary;
+}
+
+.detail {
+  margin-top: $spacing-lg;
+  padding-top: $spacing-xs;
+  border-top: 2rpx solid $color-divider;
+}
+
+.section {
+  margin-top: $spacing-md;
+}
+
+.sectionTitle {
+  display: block;
+  margin-bottom: $spacing-sm;
+  color: $color-text-primary;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+}
+
+.stepItem {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: $spacing-sm;
+}
+
+.stepIndex {
+  width: 36rpx;
+  height: 36rpx;
+  margin-right: $spacing-sm;
+  flex-shrink: 0;
+  border-radius: $radius-round;
+  color: $color-primary;
+  background: rgba(91, 91, 214, 0.08);
+  font-size: $font-size-xs;
+  line-height: 36rpx;
+  text-align: center;
+}
+
+.stepText {
+  flex: 1;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+  line-height: $line-height-normal;
+}
+
+.resultRow {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: $spacing-sm;
+}
+
+.resultLabel {
+  min-width: 64rpx;
+  margin-right: $spacing-sm;
+  padding: $spacing-xs;
+  border-radius: $radius-xs;
+  color: $color-success;
+  background: rgba(22, 163, 74, 0.08);
+  font-size: $font-size-xs;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.actualLabel {
+  color: $color-error;
+  background: rgba(227, 77, 89, 0.08);
+}
+
+.resultText {
+  flex: 1;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+  line-height: $line-height-normal;
+}
+
+.logBox {
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  background: #242438;
+}
+
+.logLine {
+  display: block;
+  margin-bottom: $spacing-xs;
+  color: #e5e7eb;
+  font-family: Consolas, Monaco, monospace;
+  font-size: $font-size-xs;
+  line-height: $line-height-normal;
+  word-break: break-all;
+}
+
+.materialList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-xs;
+}
+
+.materialTag {
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-sm;
+  color: $color-text-secondary;
+  background: $color-bg-hover;
+  font-size: $font-size-xs;
+  white-space: nowrap;
+}
