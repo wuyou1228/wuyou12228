@@ -1,0 +1,362 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: $spacing-lg $page-padding 64rpx;
+  background: linear-gradient(180deg, #edf9f7 0%, $color-bg-page 360rpx);
+}
+
+.hero {
+  padding: $spacing-md 0 $spacing-lg;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: $spacing-sm;
+  color: #0f9488;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+}
+
+.title {
+  display: block;
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+}
+
+.description {
+  display: block;
+  margin-top: $spacing-sm;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+  line-height: $line-height-loose;
+}
+
+.priorityBadge {
+  display: inline-flex;
+  margin-top: $spacing-sm;
+  padding: $spacing-xs $spacing-sm;
+  border-radius: $radius-sm;
+  background: rgba(227, 77, 89, 0.1);
+}
+
+.priorityText {
+  color: $color-error;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.modeCard,
+.storeCard,
+.scheduleCard {
+  width: 100%;
+  max-width: $max-content-width;
+  margin-bottom: $spacing-md;
+  padding: $spacing-lg;
+  border-radius: $radius-lg;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+}
+
+.modeHeader,
+.storeHeader,
+.slotHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  color: $color-text-primary;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+}
+
+.modeHint,
+.slotCount {
+  color: $color-text-tertiary;
+  font-size: $font-size-xs;
+}
+
+.modeSwitch {
+  display: flex;
+  gap: $spacing-xs;
+  margin-top: $spacing-sm;
+  padding: $spacing-xs;
+  border-radius: $radius-button;
+  background: $color-bg-hover;
+}
+
+.modeButton {
+  @include button-reset;
+  min-width: 0;
+  height: $button-height-sm;
+  flex: 1;
+  border: 2rpx solid transparent;
+  border-radius: $radius-button;
+  color: $color-text-secondary;
+  background: transparent;
+  font-size: $font-size-sm;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.modeButtonActive {
+  color: #0f9488;
+  background: $color-bg-card;
+  font-weight: $font-weight-semibold;
+}
+
+.storeHeader {
+  justify-content: flex-start;
+}
+
+.storeMark {
+  width: 80rpx;
+  height: 80rpx;
+  margin-right: $spacing-sm;
+  flex-shrink: 0;
+  border-radius: $radius-md;
+  background: linear-gradient(135deg, #0f9488 0%, #5eead4 100%);
+  @include flex-center;
+}
+
+.storeMarkText {
+  color: $color-text-white;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+}
+
+.storeInfo {
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.storeName {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  @include text-ellipsis;
+}
+
+.storeAddress {
+  margin-top: $spacing-xs;
+  color: $color-text-tertiary;
+  font-size: $font-size-xs;
+}
+
+.openBadge {
+  padding: $spacing-xs;
+  border-radius: $radius-xs;
+  color: $color-success;
+  background: rgba(22, 163, 74, 0.08);
+  font-size: $font-size-xs;
+  white-space: nowrap;
+}
+
+.serviceBox {
+  display: flex;
+  align-items: center;
+  margin-top: $spacing-md;
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  background: $color-bg-page;
+}
+
+.serviceIcon {
+  width: 80rpx;
+  height: 80rpx;
+  margin-right: $spacing-sm;
+  flex-shrink: 0;
+  border-radius: $radius-round;
+  background: rgba(15, 148, 136, 0.1);
+  @include flex-center;
+  flex-direction: column;
+}
+
+.serviceIconText {
+  color: #0f9488;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+}
+
+.serviceUnit {
+  color: #0f9488;
+  font-size: $font-size-xs;
+}
+
+.serviceInfo {
+  min-width: 0;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.serviceName {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+}
+
+.serviceDescription {
+  margin-top: $spacing-xs;
+  color: $color-text-tertiary;
+  font-size: $font-size-xs;
+  @include text-ellipsis;
+}
+
+.servicePrice {
+  color: #0f9488;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+}
+
+.dateList {
+  display: flex;
+  gap: $spacing-sm;
+  margin-top: $spacing-sm;
+}
+
+.dateButton {
+  @include button-reset;
+  min-width: 0;
+  height: 104rpx;
+  flex: 1;
+  flex-direction: column;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-md;
+  color: $color-text-secondary;
+  background: $color-bg-card;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.85;
+    transform: scale(0.98);
+  }
+}
+
+.dateButtonActive {
+  color: #0f9488;
+  border-color: #0f9488;
+  background: rgba(15, 148, 136, 0.06);
+}
+
+.dateWeek {
+  font-size: $font-size-xs;
+}
+
+.dateLabel {
+  margin-top: $spacing-xs;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.slotHeader {
+  margin-top: $spacing-lg;
+}
+
+.slotGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+  margin-top: $spacing-sm;
+}
+
+.slotButton {
+  @include button-reset;
+  width: calc(25% - 12rpx);
+  min-width: 0;
+  height: $button-height-sm;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-md;
+  color: $color-text-secondary;
+  background: $color-bg-card;
+  font-size: $font-size-sm;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.slotButtonActive {
+  color: $color-text-white;
+  border-color: #0f9488;
+  background: #0f9488;
+}
+
+.whiteScreen {
+  width: 100%;
+  max-width: $max-content-width;
+  min-height: 560rpx;
+  margin-bottom: $spacing-md;
+  padding: $spacing-lg;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-radius: $radius-lg;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+}
+
+.recoverButton {
+  @include button-reset;
+  min-width: 240rpx;
+  height: $button-height-sm;
+  padding: 0 $spacing-md;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-button;
+  color: $color-text-tertiary;
+  background: $color-bg-card;
+  font-size: $font-size-sm;
+  opacity: 0.72;
+
+  &:active {
+    opacity: 1;
+  }
+}
+
+.operationTip {
+  display: block;
+  color: $color-text-tertiary;
+  font-size: $font-size-xs;
+  text-align: center;
+}
+
+.selectionSummary {
+  width: 100%;
+  max-width: $max-content-width;
+  margin-top: $spacing-md;
+  padding: $spacing-lg;
+  border-radius: $radius-lg;
+  background: rgba(15, 148, 136, 0.07);
+}
+
+.selectionTitle {
+  display: block;
+  color: #0f9488;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+}
+
+.selectionText {
+  display: block;
+  margin-top: $spacing-xs;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.footerNote {
+  display: block;
+  margin-top: $spacing-lg;
+  color: $color-text-tertiary;
+  font-size: $font-size-xs;
+  text-align: center;
+}
